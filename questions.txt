@@ -1,0 +1,72 @@
+level1|phonics|Which word rhymes with 'bat'?|cat|dog|run|fly|0
+level1|phonics|Which word starts with the same sound as 'ship'?|chair|shoe|train|bread|1
+level1|phonics|Which word has the same vowel sound as 'cake'?|sit|hot|rain|cup|2
+level1|phonics|Which word begins with the sound /b/?|dog|bed|sun|hat|1
+level1|phonics|How many sounds are in the word 'dog'?|2|3|4|5|1
+level1|phonics|Which word has the same middle sound as 'map'?|cake|mop|mud|cap|3
+level2|phonics|Which word starts with the same sound as 'think'?|three|tree|sink|fan|0
+level2|phonics|Which word has a silent letter?|fish|knife|drum|jump|1
+level2|phonics|Which word has the same vowel sound as 'moon'?|foot|fog|food|fun|2
+level2|phonics|How many syllables are in the word 'banana'?|1|2|4|3|3
+level2|phonics|Which word rhymes with 'light'?|lit|night|late|lot|1
+level2|phonics|Which word starts with the same sound as 'phone'?|fish|pan|hat|bone|0
+level3|phonics|Which word has a silent 'b'?|bubble|baby|table|lamb|3
+level3|phonics|Which word has the same vowel sound as 'boy'?|toy|bow|bug|bee|0
+level3|phonics|How many syllables are in the word 'elephant'?|2|3|4|5|1
+level3|phonics|Which word has the same ending sound as 'nation'?|nature|native|station|nanny|2
+level3|phonics|Which word does NOT rhyme with the others?|cake|lake|cook|bake|2
+level3|phonics|Which word has the soft 'c' sound as in 'city'?|cat|circle|cup|candy|1
+level1|vocabulary|What does the word 'brief' mean?|Very long|Short in time|Loud noise|Colorful|1
+level1|vocabulary|What is the opposite of 'hot'?|cold|big|fast|soft|0
+level1|vocabulary|Which word means the same as 'big'?|tiny|slow|large|cold|2
+level1|vocabulary|Where do we go to borrow books?|kitchen|garden|market|library|3
+level1|vocabulary|What does 'happy' mean?|Feeling sad|Feeling glad|Feeling sleepy|Feeling angry|1
+level1|vocabulary|Which of these gives us milk?|pencil|shoe|cow|stone|2
+level2|vocabulary|What does 'enormous' mean?|Very small|Very fast|Very large|Very quiet|2
+level2|vocabulary|What does 'exhausted' mean?|Very happy|Very hungry|Very scared|Very tired|3
+level2|vocabulary|What is the opposite of 'ancient'?|modern|old|broken|heavy|0
+level2|vocabulary|What does 'rapid' mean?|slow|fast|quiet|heavy|1
+level2|vocabulary|What does 'generous' mean?|Always late|Afraid of the dark|Willing to share|Very tired|2
+level2|vocabulary|Which word means 'to look at something carefully'?|ignore|forget|throw|observe|3
+level3|vocabulary|What does 'reluctant' mean?|eager|unwilling|joyful|careless|1
+level3|vocabulary|What does 'scarce' mean?|plentiful|very loud|hard to find|colourful|2
+level3|vocabulary|Which word means the same as 'conceal'?|hide|show|break|find|0
+level3|vocabulary|What does 'fragile' mean?|very heavy|very sweet|always wet|easily broken|3
+level3|vocabulary|What does 'diligent' mean?|lazy|hardworking|noisy|forgetful|1
+level3|vocabulary|What is the opposite of 'victory'?|journey|honour|defeat|courage|2
+level1|comprehension|Tom woke up early, ate a quick breakfast, and ran to the bus stop. He made it just in time. - Why did Tom wake up early?|To eat a big lunch|To go to the park|To catch the bus|To sleep more|2
+level1|comprehension|Sara loved painting. Every weekend she would set up her easel in the garden. Her favourite colours were blue and green. - What is Sara's hobby?|Gardening|Cooking|Painting|Reading|2
+level1|comprehension|The sky turned dark and the wind picked up. People rushed inside and closed their windows. - What was probably happening?|A storm was coming|The sun was rising|School was starting|A parade was coming|0
+level1|comprehension|Ali has a red ball. He plays with it in the park. - What colour is Ali's ball?|Blue|Green|Yellow|Red|3
+level1|comprehension|The cat sat on the mat. It was fast asleep. - What was the cat doing?|Eating|Sleeping|Running|Jumping|1
+level1|comprehension|Mina has two books and one pen. - How many books does Mina have?|1|3|2|4|2
+level2|comprehension|Every morning, Zara feeds the hens in her yard before school. One hen lays an egg each day. - What does Zara do before school?|Reads a book|Plays cricket|Washes dishes|Feeds the hens|3
+level2|comprehension|The river was frozen, so the children could not swim. Instead, they slid on the ice. - Why could the children not swim?|The water was frozen|They were tired|It was night|They had no clothes|0
+level2|comprehension|Bilal forgot his umbrella. On the way home it began to pour, and he reached home completely wet. - What happened to Bilal?|He stayed dry|He got wet in the rain|He lost his bag|He went to the market|1
+level2|comprehension|Farmers in the village wake before sunrise. They water the fields while the air is still cool. - Why do farmers water the fields early?|School starts early|It is lunch time|The morning air is cool|They like sunrise|2
+level2|comprehension|Hina's grandmother tells her a story every night before bed. Hina's favourite stories are about brave princesses. - When does Hina's grandmother tell stories?|In the morning|At lunch|On Sundays only|At night|3
+level2|comprehension|A small seed was planted in soil and given water every day. After two weeks, a tiny green shoot appeared. - What happened after two weeks?|The seed disappeared|A shoot appeared|The soil dried up|The seed turned red|1
+level3|comprehension|Ahmed studied hard for weeks. On the day of the exam, he felt calm and answered every question with confidence. - Why was Ahmed calm?|The exam was easy|He was sleepy|He was well prepared|He copied from a friend|2
+level3|comprehension|The library was silent except for the soft turning of pages. A student near the window whispered a question and was gently shushed. - What can we infer about the library?|It is a noisy place|It is closed|It is a cafe|Talking loudly is discouraged|3
+level3|comprehension|Although the path was steep and the sun was strong, Rabia kept climbing. By noon she reached the top, tired but proud. - Which word best describes Rabia?|Determined|Careless|Lazy|Frightened|0
+level3|comprehension|Plastic bags take hundreds of years to break down. Many towns now ask shoppers to use cloth bags instead. - Why are towns asking people to use cloth bags?|Cloth bags are cheaper to make|Plastic bags stay in nature for a very long time|Plastic bags are heavy|Shops have no plastic|1
+level3|comprehension|The bakery smelled of warm bread. A long line of customers waited outside, even though it was raining. - What does the long line suggest?|The bakery is closed|Bread is free|The bread is popular|It is a holiday|2
+level3|comprehension|When the power went out, Usman lit a candle and kept reading. Soon his sister joined him, and they read together until the lights came back. - What did they do during the power cut?|Slept|Read by candlelight|Played outside|Cooked dinner|1
+level1|sentence structure|Fill in the blank: The cat is hiding ______ the table.|on|under|through|loudly|1
+level1|sentence structure|Choose the correct sentence.|Him goes to school.|He go to school.|He goes to school.|He going to school.|2
+level1|sentence structure|Fill in the blank: She ______ her homework before dinner.|do|does|did|doing|2
+level1|sentence structure|Which sentence is correct?|I am a boy.|I is a boy.|I are a boy.|I be a boy.|0
+level1|sentence structure|Fill in the blank: The birds ______ in the sky.|flies|is fly|flying|fly|3
+level1|sentence structure|Which sentence is in the correct order?|Ball the red is.|The ball is red.|Red is the ball.|Is red ball the.|1
+level2|sentence structure|Fill in the blank: Ali and Sara ______ playing cricket.|is|am|are|be|2
+level2|sentence structure|Choose the correct sentence.|She don't like tea.|She not like tea.|She no likes tea.|She doesn't like tea.|3
+level2|sentence structure|Fill in the blank: Yesterday, we ______ to the market.|go|goes|went|going|2
+level2|sentence structure|Which sentence uses capital letters and full stops correctly?|My brother is tall.|my brother is tall|my Brother is tall.|My brother is tall|0
+level2|sentence structure|Fill in the blank: There are two ______ in the garden.|bird|birds|birdes|bird's|1
+level2|sentence structure|Fill in the blank: He runs ______ than me.|fast|fastest|more fast|faster|3
+level3|sentence structure|Fill in the blank: If it rains tomorrow, we ______ stay home.|will|would have|are|did|0
+level3|sentence structure|Choose the correct sentence.|Neither of the boys have finished.|Neither of the boys are finished.|Neither of the boys has finished.|Neither boys has finished.|2
+level3|sentence structure|Fill in the blank: She has lived here ______ 2015.|for|since|from|during|1
+level3|sentence structure|Which sentence is in the passive voice?|The cat chased the mouse.|Cats like mice.|The mouse runs fast.|The mouse was chased by the cat.|3
+level3|sentence structure|Fill in the blank: This is the ______ book I have ever read.|good|better|best|most good|2
+level3|sentence structure|Which sentence is punctuated correctly?|"Where are you going" asked Mum.|"Where are you going?" asked Mum.|"Where are you going," asked Mum?|Where are you going? asked "Mum."|1
