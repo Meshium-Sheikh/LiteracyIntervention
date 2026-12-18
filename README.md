@@ -111,13 +111,65 @@ g++ -std=c++17 main.cpp -o literacy
 
 Run the binary from the same folder as `questions.txt`.
 
-### Usage
+## How to use this project
 
-1. **Run a student session** — enter the student's name; new students
-   are prompted for age and grade. Answer 8 adaptive questions.
-2. **View class report** — class averages per skill, students needing
-   attention, most improved, and a summary table.
-3. **Exit.**
+### 1. Prepare the question bank
+
+Create `questions.txt` in the same folder as the program or download questions.txt from this project(see the
+[format above](#questionstxt-format)). You need questions at levels 1–3
+for all four skills. The program will not start without this file.
+
+### 2. Start the program
+
+```bash
+./literacy
+```
+
+You'll see a menu:
+
+```
+1. Run a student session
+2. View class report
+3. Exit
+```
+
+### 3. Run student sessions
+
+Choose **1**, then enter the student's name.
+
+- **First time:** you're prompted for age and grade. The student answers
+  8 questions, and their file (`<name>.txt`) and roster entry are created.
+- **Returning student:** the program loads their history, shows current
+  skill levels, and weights the session toward their weakest skills.
+
+After each session you'll see scores per skill, any level-ups, overall
+percentage, streak, and personal best. You can optionally open the full
+student report.
+
+### 4. Repeat over time
+
+Run a session for each student regularly (e.g. weekly). The intervention
+system needs **at least 3 sessions** before it can flag a student — a
+skill is flagged when it improves by 5% or less across the last three
+sessions.
+
+### 5. Review the class report
+
+Choose **2** to see:
+
+- Class average per skill and the most common weak area
+- Students needing attention (with the specific flagged skills)
+- Students with too little data yet (fewer than 3 sessions)
+- Most improved student
+- Average literacy level across the class
+- A summary table of every student
+
+### 6. Act on the flags
+
+For any student flagged `[!] INTERVENTION NEEDED`, open their individual
+report (run a session and choose to view it, or inspect `<name>.txt`).
+Each flag names the specific skill that has stalled, so the teacher or
+NGO worker knows exactly where to focus support.
 
 ## Why this exists
 
