@@ -1,9 +1,22 @@
 # Literacy Intervention Project
+## Contents
+
+- [What it does](#what-it-does)
+- [Features](#features)
+- [Project structure](#project-structure)
+  - [`questions.txt` format](#questionstxt-format)
+  - [`<student-name>.txt` format](#student-nametxt-format)
+- [Build and run](#build-and-run)
+- [How to use this project](#how-to-use-this-project)
+- [Why this exists](#why-this-exists)
+- [Limitations and future work](#limitations-and-future-work)
+- [Authors](#authors)
 
 A C++ diagnostic and targeted-practice tool for teachers and NGO workers
 to assess, track, and support early literacy in students.
 
 Built as a first-semester Computer Programming C++ project.
+
 
 ## What it does
 
