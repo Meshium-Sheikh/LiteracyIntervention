@@ -41,6 +41,42 @@ report showing the students that need the most attention, the skill the class is
   improved student, average literacy level
 - Streaks, personal bests, and per-skill response timing
 
+1. The question bank (72 questions, 3 levels)
+
+Questions live in a plain text file, one per line, with fields separated by |: level, skill, question text, four options and the index of the correct answer. The program parses this file at startup into an array. There are 72 questions across the four skills and three difficulty levels (L1 to L3), so adding a question means adding a line, not editing code.
+
+2. How the program tells new from returning students
+
+Each student gets their own file, named after them (name.txt). When a name is entered, the program tries to read that file. If it can't find any session history, it treats the student as new: it asks for age and grade, writes a header, and adds them to the class roster (class.txt, with a duplicate check). If history exists, it greets them with "Welcome back", shows their age, grade, sessions completed and current level in each skill, and carries on from where they left off.
+
+3. Session by session
+
+Session 1 is the diagnostic. Every student starts at Level 1 in all four skills, and the 8-question session splits evenly: 2 phonics, 2 vocabulary, 2 comprehension, 2 sentence structure.
+
+Session 2 onward is targeted. The program reads the last session and classifies each skill: 80%+ is strong, 50%+ is average, below 50% is weak. Those labels become question slots: weak skills get 3, average get 2, strong get 1, rebalanced to total 8. A student who is weak at phonics and strong at vocabulary will get more phonics and less vocabulary, with no teacher setting anything.
+
+Question selection: The program filters the 72 questions by skill and the student's current level in that skill, shuffles each pool with a Fisher-Yates shuffle, and draws the number of slots assigned. If a pool runs short, it fills the rest from the other skills so a session is always 8 questions.
+
+Levelling up: Scoring 80%+ in a skill during a session moves that skill up one level, up to L3. Levels are tracked per skill, so a student can be on L3 in phonics and L1 in comprehension. They are saved in the file and picked up in the next session.
+
+4. The timer
+
+Around every answer, the program starts a steady_clock before the input and stops it after, then records the seconds per question. Times are averaged per skill, saved with each session, and never shown to the student, so there's no pressure. The report shows the latest and average response time per skill, so a teacher can see a child who answers correctly but slowly, which a score alone would hide.
+
+5. The intervention flag
+
+After 3 sessions, the program compares each skill's score in the latest session with the oldest of the last three. If the improvement is 5 percentage points or less, that skill is flagged. It also looks at the direction of the latest change, so the labels are more specific than pass or fail: "Weak but improving", "Progressing but declining", or "Historically strong, recent downward trend". Flags are written to the student's file.
+
+Technically, one analysis function runs on all four skills using pointers to struct members (int SkillArea::*), instead of copying the same code four times.
+
+6. Streaks and personal best
+
+The program tracks the longest run of correct answers per session, shows encouragement at 3 and 5 in a row, and compares each session's overall score against the student's previous sessions to announce a new personal best.
+
+7. The class report
+
+It loads every student on the roster and shows the class average per skill, the most common weak area (the skill with the lowest class average), students flagged for intervention, who has improved the most (first session vs latest), and the average literacy level out of 3. Students with fewer than 3 sessions are listed separately as "not enough data yet", so the report doesn't make claims it can't back up.
+
 ## Project structure
 
 ```
