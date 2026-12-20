@@ -1,4 +1,9 @@
 # Literacy Intervention Project
+***C++ diagnostic and targeted-practice tool for teachers and NGO workers***
+
+***to assess, track, and support early literacy in students.***
+
+***Built as a first-semester Computer Programming C++ project.***
 ## Contents
 - [Screenshots](#Screenshots)
 - [What it does](#what-it-does)
@@ -19,11 +24,6 @@
 <img width="820" height="1042" alt="image" src="https://github.com/user-attachments/assets/b063babf-2d2b-4fec-8295-38533afd8d33" />
 <img width="387" height="782" alt="image" src="https://github.com/user-attachments/assets/49b7bf5e-ce56-46b3-b16b-a5fcf4ed6c8f" />
 <img width="488" height="383" alt="image" src="https://github.com/user-attachments/assets/f7486e05-9781-4d6c-9819-ea3ca039afb6" />
-
-A C++ diagnostic and targeted-practice tool for teachers and NGO workers
-to assess, track, and support early literacy in students.
-
-Built as a first-semester Computer Programming C++ project.
 
 
 ## What it does
